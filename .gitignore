@@ -1,0 +1,3 @@
+assistant/config.php
+assistant/data/*
+!assistant/data/.htaccess
