@@ -12,6 +12,14 @@ A drop-in **AI chat assistant for any PHP website**. It answers visitors from yo
 
 > See it live: the AI assistant on [kriatiz.com](https://kriatiz.com/en/) runs on the same approach. Built by [Vladyslav Koshelyev (KRIATIZ)](https://kriatiz.com/en/services/ai-chatbots/).
 
+## Install with Composer
+
+```bash
+composer create-project gunner91/site-ai-assistant my-assistant
+```
+
+Then copy `my-assistant/assistant/` to your website and follow the quick start below.
+
 ## Quick start
 
 1. Copy the `assistant/` folder to your website, e.g. `https://example.com/assistant/`.

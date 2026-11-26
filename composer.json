@@ -1,0 +1,24 @@
+{
+    "name": "gunner91/site-ai-assistant",
+    "description": "Drop-in AI chat assistant for any PHP website: answers from your Markdown knowledge base, captures leads to Telegram, works with any OpenAI-compatible model, built-in cost limits. No dependencies.",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["ai", "chatbot", "assistant", "llm", "openai", "deepseek", "rag", "lead-generation", "website-widget"],
+    "homepage": "https://github.com/Gunner91/site-ai-assistant",
+    "authors": [
+        {
+            "name": "Vladyslav Koshelyev",
+            "homepage": "https://kriatiz.com/en/services/ai-chatbots/",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Gunner91/site-ai-assistant/issues",
+        "source": "https://github.com/Gunner91/site-ai-assistant"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    }
+}
